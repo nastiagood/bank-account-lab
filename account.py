@@ -2,7 +2,7 @@
     """Знімає кошти з урахуванням комісії 1% та перевірки балансу."""
     if amount <= 0:
         raise ValueError("Сума зняття має бути більшою за нуль")
-    fee = round(amount * 0.01, 2)
+    fee = round(amount * 0.05, 2)
     total = round(amount + fee, 2)
     if total > balance:
         raise ValueError("Недостатньо коштів на рахунку з урахуванням комісії")
