@@ -8,5 +8,6 @@
         raise ValueError("Недостатньо коштів на рахунку з урахуванням комісії")
     return round(balance - total, 2)
 
+
 if __name__ == "__main__":
     print(withdraw(1000, 200))
