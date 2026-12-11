@@ -1,3 +1,11 @@
 ﻿__pycache__/
 *.pyc
 .vscode/
+
+.venv/
+.coverage
+report.xml
+
+.venv/
+.coverage
+report.xml
